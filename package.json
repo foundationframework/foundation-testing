@@ -1,0 +1,85 @@
+{
+  "name": "@ottili/foundation-testing",
+  "version": "3.0.0-alpha.1",
+  "description": "Ottili Foundation v2 — foundation-testing (D0 package skeleton)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./fake-server": {
+      "types": "./dist/fake-server.d.ts",
+      "import": "./dist/fake-server.js"
+    },
+    "./conformance": {
+      "types": "./dist/conformance.d.ts",
+      "import": "./dist/conformance.js"
+    },
+    "./swarm-testkit": {
+      "types": "./dist/swarm-testkit.d.ts",
+      "import": "./dist/swarm-testkit.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "ottili": {
+    "layer": "foundation",
+    "runtime": [
+      "B",
+      "N",
+      "S",
+      "T"
+    ],
+    "runtime_proven_by_d0_consumers": [
+      "N",
+      "S"
+    ],
+    "version_group": "3.0.0-alpha.1",
+    "stage": "D0"
+  },
+  "scripts": {
+    "build": "node ../../tooling/workspace/build-package.mjs",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "devDependencies": {
+    "typescript": "5.7.2",
+    "@ottili/contracts-core": "3.0.0-alpha.1",
+    "@ottili/sdk-runtime": "3.0.0-alpha.1",
+    "@ottili/identity": "3.0.0-alpha.1",
+    "@ottili/contracts-registry": "3.0.0-alpha.1",
+    "@ottili/legacy-adapters": "3.0.0-alpha.1",
+    "@ottili/foundation-contracts": "3.0.0-alpha.1",
+    "@ottili/foundation-core": "3.0.0-alpha.1",
+    "@ottili/foundation-client": "3.0.0-alpha.1",
+    "@ottili/foundation-auth": "3.0.0-alpha.1",
+    "@ottili/foundation-design": "3.0.0-alpha.1",
+    "@ottili/foundation-ui": "3.0.0-alpha.1",
+    "@ottili/foundation-tui": "3.0.0-alpha.1",
+    "@ottili/foundation-react": "3.0.0-alpha.1",
+    "@ottili/foundation-capabilities": "3.0.0-alpha.1",
+    "@ottili/foundation-extensions": "3.0.0-alpha.1",
+    "@ottili/extension-sdk": "3.0.0-alpha.1",
+    "@ottili/foundation-framework": "3.0.0-alpha.1",
+    "@ottili/events-core": "3.0.0-alpha.1",
+    "@ottili/audit-sdk": "3.0.0-alpha.1",
+    "@ottili/ooie-sdk": "3.0.0-alpha.1",
+    "@ottili/security-sdk": "3.0.0-alpha.1",
+    "@ottili/observability-sdk": "3.0.0-alpha.1",
+    "@ottili/files-sdk": "3.0.0-alpha.1",
+    "@ottili/flows-sdk": "3.0.0-alpha.1",
+    "@ottili/settings-sdk": "3.0.0-alpha.1",
+    "@ottili/billing-sdk": "3.0.0-alpha.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/foundationframework/foundation-testing.git"
+  }
+}
