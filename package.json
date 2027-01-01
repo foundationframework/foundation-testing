@@ -50,9 +50,6 @@
     "typescript": "5.7.2",
     "@ottili/contracts-core": "3.0.0-alpha.2",
     "@ottili/sdk-runtime": "3.0.0-alpha.2",
-    "@ottili/identity": "3.0.0-alpha.2",
-    "@ottili/contracts-registry": "3.0.0-alpha.2",
-    "@ottili/legacy-adapters": "3.0.0-alpha.2",
     "@ottili/foundation-contracts": "3.0.0-alpha.2",
     "@ottili/foundation-core": "3.0.0-alpha.2",
     "@ottili/foundation-client": "3.0.0-alpha.2",
@@ -63,17 +60,7 @@
     "@ottili/foundation-react": "3.0.0-alpha.2",
     "@ottili/foundation-capabilities": "3.0.0-alpha.2",
     "@ottili/foundation-extensions": "3.0.0-alpha.2",
-    "@ottili/extension-sdk": "3.0.0-alpha.2",
-    "@ottili/foundation-framework": "3.0.0-alpha.2",
-    "@ottili/events-core": "3.0.0-alpha.2",
-    "@ottili/audit-sdk": "3.0.0-alpha.2",
-    "@ottili/ooie-sdk": "3.0.0-alpha.2",
-    "@ottili/security-sdk": "3.0.0-alpha.2",
-    "@ottili/observability-sdk": "3.0.0-alpha.2",
-    "@ottili/files-sdk": "3.0.0-alpha.2",
-    "@ottili/flows-sdk": "3.0.0-alpha.2",
-    "@ottili/settings-sdk": "3.0.0-alpha.2",
-    "@ottili/billing-sdk": "3.0.0-alpha.2"
+    "@ottili/foundation-framework": "3.0.0-alpha.2"
   },
   "publishConfig": {
     "access": "public"
